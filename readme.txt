@@ -33,3 +33,9 @@ No patches required, no core changes
 
 Block course_descendants is related to course_ascendants that provides
 a "subcoures" summary and a simple way to open/close subchapters (metacourses).
+
+=============== 2026081200 (X.X.0002) :
+
+Coding style: the PSR12 operator spacing rules are now disabled at the top of the PHP files, as string concatenations are
+written without spaces. No functional change.
+Coding style: the header docblock of the PHP files is now followed by a single blank line.
