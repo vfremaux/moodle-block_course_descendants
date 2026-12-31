@@ -37,6 +37,6 @@ $plugin->component = 'block_course_descendants'; // Full name of the plugin (use
 $plugin->maturity = MATURITY_STABLE;
 
 // Non moodle attributes.
-$plugin->codeincrement = '4.5.0002';
+$plugin->codeincrement = '4.5.0003';
 $plugin->privacy = 'private';
 $plugin->distribution = 'marketplace';

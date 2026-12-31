@@ -239,8 +239,8 @@ class block_course_descendants extends block_list {
      * Serialize and store config data
      * @param object $data
      * @param object $nolongerused imposed by parent implementation (core)
-     * @SuppressWarning(PHPMD.UnusedFormalParameter)
-     * @SuppressWarning(PHPMD.BooleanArgumentFlag)
+     * @SuppressWarnings(PHPMD.UnusedFormalParameter)
+     * @SuppressWarnings(PHPMD.BooleanArgumentFlag)
      */
     public function instance_config_save($data, $nolongerused = false) {
         if (!isset($data->showdescription)) {
