@@ -22,7 +22,12 @@
  * @copyright   2013 Valery Fremaux (https://www.activeprolearn.com)
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 defined('MOODLE_INTERNAL') || die();
+
+// Abusive PSR12 rule : adds useless spaces in string concatenation.
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceBefore
+// phpcs:disable PSR12.Operators.OperatorSpacing.NoSpaceAfter
 
 require_once($CFG->libdir . '/formslib.php');
 
@@ -31,7 +36,7 @@ require_once($CFG->libdir . '/formslib.php');
  */
 class block_course_descendants_edit_form extends block_edit_form {
     /**
-     * Block's specific d?finition.
+     * Block's specific definition.
      * @param object $mform
      */
     public function specific_definition($mform) {
